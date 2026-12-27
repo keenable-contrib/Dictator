@@ -675,6 +675,7 @@ public struct RemoteMCPApp: Equatable {
         RemoteMCPApp(id: "webflow", name: "Webflow", url: "https://mcp.webflow.com/mcp", summary: "Sites, pages and CMS collections."),
         RemoteMCPApp(id: "huggingface", name: "Hugging Face", url: "https://huggingface.co/mcp", summary: "Search models, datasets and Spaces."),
         RemoteMCPApp(id: "speko", name: "Speko", url: "https://dictator.speko.ai/mcp", summary: "Narration in natural voices and many languages, transcription, phone calls from your own number and an AI receptionist."),
-        RemoteMCPApp(id: "aimlapi", name: "AI/ML API", url: "https://mcp.aimlapi.com/mcp", summary: "Web search, page crawling, document parsing, social and SEO data, and chat, image, video and speech models. Model search and account checks are free; tool runs and generations are billed to your AI/ML API account.")
+        RemoteMCPApp(id: "aimlapi", name: "AI/ML API", url: "https://mcp.aimlapi.com/mcp", summary: "Web search, page crawling, document parsing, social and SEO data, and chat, image, video and speech models. Model search and account checks are free; tool runs and generations are billed to your AI/ML API account."),
+        RemoteMCPApp(id: "keenable", name: "Keenable", url: "https://api.keenable.ai/mcp-public", summary: "Web search and page reading as clean text. No account needed. Searches and page addresses are sent to Keenable and logged there.")
     ]
 }
